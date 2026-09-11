@@ -83,7 +83,7 @@ export const ContactSection = () => {
                 <div>
                   <h4 className="font-medium"> Location</h4>
                   <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
-                    Rohtak , Haryana , India
+                    Sitamarhi , Bihar , India
                   </a>
                 </div>
               </div>

@@ -38,8 +38,8 @@ export const AboutSection = () => {
 
               {/* ✅ FIXED DOWNLOAD CV */}
               <a
-                href="/LATEST_Res.pdf"
-                download
+                href="/my_latest_res.pdf?v=20260911"
+                download="Pratyush_Resume.pdf"
                 className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
               >
                 Download CV
