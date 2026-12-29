@@ -6,23 +6,29 @@ const skills = [
   { name: "HTML/CSS", level: 95, category: "frontend" },
   { name: "JavaScript", level: 90, category: "frontend" },
   { name: "React", level: 90, category: "frontend" },
+  { name: "Next.js", level: 80, category: "frontend" },
   { name: "Tailwind CSS", level: 90, category: "frontend" },
 
 
   // Backend
-  { name: "Node.js", level: 70, category: "backend" },
+  { name: "Node.js", level: 85, category: "backend" },
   { name: "Express", level: 90, category: "backend" },
   { name: "MongoDB", level: 85, category: "backend" },
   { name: "SQL", level: 90, category: "backend" },
+  { name: "Spring Boot", level: 75, category: "backend" },
 
    //programming languages
-     { name: "C++", level: 90, category: "language" },
+  { name: "C++", level: 90, category: "language" },
+  { name: "Python", level: 85, category: "language" },
+  { name: "Java", level: 80, category: "language" },
 
   // Tools
   { name: "Git/GitHub", level: 90, category: "tools" },
   { name: "Linux", level: 80, category: "tools" },
   { name: "VS Code", level: 95, category: "tools" },
   { name: "Deployment", level: 90, category: "tools" },
+  { name: "Jenkins", level: 75, category: "tools" },
+  { name: "Claude Code", level: 85, category: "tools" },
   
 ];
 
